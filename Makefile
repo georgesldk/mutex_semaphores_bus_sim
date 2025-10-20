@@ -1,6 +1,6 @@
 CC = gcc
 CFLAGS = -Wall -Werror -pthread
-TARGET = shell
+TARGET = bus
 
 all: $(TARGET)
 
